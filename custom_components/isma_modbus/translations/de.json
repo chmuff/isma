@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ISMA Modbus TCP Integration",
+        "description": "Konfigurationsmethode wählen",
+        "menu_options": {
+          "manual": "Manuelle Konfiguration",
+          "discovery": "Automatische Erkennung"
+        }
+      },
+      "manual": {
+        "title": "Manuelle Konfiguration",
+        "description": "ISMA-Modul Verbindungsdetails eingeben",
+        "data": {
+          "host": "IP-Adresse",
+          "port": "Port",
+          "slave_id": "Slave ID",
+          "name": "Name (optional)",
+          "device_type": "Gerätetyp"
+        }
+      },
+      "discovery": {
+        "title": "Gerät auswählen",
+        "description": "Erkanntes ISMA-Modul auswählen",
+        "data": {
+          "device": "Gerät"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum ISMA-Modul fehlgeschlagen",
+      "unknown": "Unerwarteter Fehler aufgetreten"
+    },
+    "abort": {
+      "already_configured": "Gerät ist bereits konfiguriert",
+      "no_devices_found": "Keine ISMA-Geräte im Netzwerk gefunden"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ISMA Modbus Optionen",
+        "description": "ISMA-Modul Optionen konfigurieren",
+        "data": {
+          "device_type": "Gerätetyp"
+        }
+      }
+    }
+  }
+}
